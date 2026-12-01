@@ -1,7 +1,7 @@
 // PDF 전자결재 — 화면 동작 (v2.0)
 // 서버: 구글 Apps Script(config.js의 API_URL) / PDF 읽기·서명: pdf.js + pdf-lib (브라우저 안에서 처리)
-import { API_URL } from './config.js';
-import { loadPdf, findApprovalCells, stampApprove, stampReject, fmtDateTime } from './core.js';
+import { API_URL } from './config.js?v=2.0.1';
+import { loadPdf, findApprovalCells, stampApprove, stampReject, fmtDateTime } from './core.js?v=2.0.1';
 
 const $ = id => document.getElementById(id);
 const IS_MOBILE = (navigator.userAgentData && navigator.userAgentData.mobile) || /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);

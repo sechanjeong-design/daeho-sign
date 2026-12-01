@@ -1,6 +1,6 @@
 // PDF 전자결재 - 서비스 워커 (앱 파일 캐시: 인터넷이 느릴 때 빨리 열리도록)
 // 결재 데이터(서버 요청)는 저장하지 않습니다.
-const VERSION = 'v2.0.0';           // 앱 파일을 고치면 이 값을 올려 주세요
+const VERSION = 'v2.0.1';           // 앱 파일을 고치면 이 값과 index.html·app.js의 ?v= 값을 함께 올려 주세요
 const APP_CACHE = 'ea-app-' + VERSION;
 const ASSETS = [
   './', './index.html', './app.js', './core.js', './config.js', './manifest.webmanifest',
